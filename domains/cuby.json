@@ -1,0 +1,10 @@
+{
+  "description": "Website for Cuby, my game engine project",
+  "owner": {
+    "username": "cuby3D",
+    "email": "the.hollowed.lord@gmail.com"
+  },
+  "records": {
+    "A": ["216.198.79.1"]
+  }
+}
